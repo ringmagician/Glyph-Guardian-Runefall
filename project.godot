@@ -18,13 +18,9 @@ _global_script_class_icons={
 "AdMob": "res://admob-lib/icon.png"
 }
 
-[NativeLib]
-
-Python="C:/Users/vipul/AppData/Local/Microsoft/WindowsApps/PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0/python.exe"
-
 [application]
 
-config/name="Word Charmer"
+config/name="Glyph Guardian: Runefall"
 run/main_scene="res://Scenes/SplashScreen.tscn"
 boot_splash/image="res://Resources/UI Elements/Boot/Splash.png"
 boot_splash/bg_color=Color( 0.12549, 0.145098, 0.192157, 1 )
@@ -36,7 +32,7 @@ config/quit_on_go_back=false
 Global="*res://Scripts/global.gd"
 GooglePlay="*res://Scripts/Integrations/GooglePlay.gd"
 SavedGames="*res://Scripts/Integrations/SavedGames.gd"
-localnotification="*res://scripts/localnotification.gd"
+localnotification="*res://Scripts/localnotification.gd"
 
 [display]
 

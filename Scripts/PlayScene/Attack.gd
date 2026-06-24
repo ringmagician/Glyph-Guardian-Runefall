@@ -32,7 +32,9 @@ func _on_Attack_pressed():
 	if sceneRoot.isPowerupPotionSet:
 		totalDamage += int( int(totalDamage) * int(SavedGames.saveGameDict["powerUpPotionHP"])/100)
 		sceneRoot.isPowerupPotionSet = false
-	
+
+	totalDamage = sceneRoot.apply_word_streak(totalDamage)
+
 	emit_signal("player_attack", totalDamage)
 
 func calculate_damage():

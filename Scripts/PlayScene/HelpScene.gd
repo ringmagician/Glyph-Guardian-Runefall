@@ -19,13 +19,13 @@ var bleedTileScene
 
 # Tile information strings
 var powerupTileString = "Increase the attack of the tile by %s HP"
-var healTileString = "Heals wizard by %s HP"
+var healTileString = "Heals guardian by %s HP"
 var freezeTileString = "Freezes the enemy and deals extra damage of %s HP"
 var burnTileString = "Deals extra %s%% damage of enemy's health"
 var paralyzeTileString = "Decreases all stats of the enemy by %s%%"
 var questionMarkTileString = "This tile automatically replaces with any other letter(a-z) when used while making a word. You can use only one ? tile in a word"
 var noDamageTileString = "This is an Enemy tile, when used this tile doesn't deal any damage to the enemy"
-var bleedTileString = "This is an Enemy Tile, using this tile will lead to wizard losing some of his health"
+var bleedTileString = "This is an Inkbound Tile. Using it drains some guardian health"
 
 
 func _ready():

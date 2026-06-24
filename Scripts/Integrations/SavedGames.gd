@@ -1,6 +1,6 @@
 extends Node
 
-var savePath = "user://save.dat"
+var savePath = "user://glyph_guardian_save.dat"
 
 var saveGameDict = {
 	# Game version, usefull for upgrades
@@ -63,7 +63,7 @@ func _ready():
 
 func save_game_state():
 	var file = File.new()
-	var error = file.open_encrypted_with_pass(savePath, File.WRITE, "wordCharmerMadeWithGodot1")
+	var error = file.open_encrypted_with_pass(savePath, File.WRITE, "glyphGuardianSaveV1")
 	if error == OK:
 		file.store_var(saveGameDict)
 		file.close()
@@ -74,7 +74,7 @@ func save_game_state():
 func load_game_state():
 	var file = File.new()
 	if file.file_exists(savePath):
-		var error = file.open_encrypted_with_pass(savePath, File.READ, "wordCharmerMadeWithGodot1")
+		var error = file.open_encrypted_with_pass(savePath, File.READ, "glyphGuardianSaveV1")
 		if error == OK:
 			saveGameDict = file.get_var()
 			file.close()

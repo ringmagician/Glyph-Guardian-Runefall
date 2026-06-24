@@ -2,7 +2,7 @@ extends Node
 
 var play_games_services = null
 var sync_google_play = false
-var save_game_name = "WordCharmerSavedGames"
+var save_game_name = "GlyphGuardianSavedGames"
 
 const LEADERBOARD_ID = ""
 
@@ -49,19 +49,19 @@ func log_in_from_buttons():
 
 func save_game() -> void:
 	if play_games_services:
-		play_games_services.saveSnapshot(save_game_name, to_json(SavedGames.saveGameDict), "This is a saved game file for Word Charmer game")
+		play_games_services.saveSnapshot(save_game_name, to_json(SavedGames.saveGameDict), "Saved game data for Glyph Guardian")
 
 
 func load_saved_games() -> void:
 	if play_games_services:
 		play_games_services.loadSnapshot(save_game_name)
-		#play_games_services.showSavedGames("WordCharmerSavedGames", true, true, 5)
+		#play_games_services.showSavedGames("GlyphGuardianSavedGames", true, true, 5)
 
 func _init() -> void:
 	if Engine.has_singleton("GodotPlayGamesServices"):
 		play_games_services = Engine.get_singleton("GodotPlayGamesServices")
 		#play_games_services.init(true)
-		#play_games_services.initWithSavedGames(true, "WordCharmerSavedGames")
+		#play_games_services.initWithSavedGames(true, "GlyphGuardianSavedGames")
 		play_games_services.initWithSavedGames(true, save_game_name,false, false, "")
 		
 

@@ -2,14 +2,14 @@ extends Control
 
 var playSceneRef
 var dialog = [
-	'Hi, I am your buddy Wizard. Help me eradicate all the evil forces from my magical world.',
-	'Use the grid to create a valid word, longer words deal more damage.',
-	'Attack button will be enabled as soon as you create a valid word.',
+	'Archivist Ari here. The Inkbound have breached the living archive, and every word you forge seals another page.',
+	'Use the grid to create a valid word. Longer words strike harder and can start a Rune Streak.',
+	'The Attack button wakes as soon as the archive accepts your word.',
 	'You can deselect a letter by clicking on the selected letter.',
 	'Use the "Shuffle" button to change the letters of the grid.',
-	'Can\'t find a word?? Use the search button to automatically find a word',
-	'You can view the Wizard\'s and Enemy\'s stats by clicking on them. Stats can be upgraded from the store.',
-	'Lets get started!!!'
+	'Can\'t find a word? Use the search button to reveal a strong archive word.',
+	'You can view Guardian and Inkbound stats by clicking on them. Stats can be upgraded from the shop.',
+	'Open the first seal. The archive is counting on you.'
 ]
 
 var dialog_index = 0

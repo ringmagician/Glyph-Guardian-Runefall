@@ -18,7 +18,7 @@ var paralyseTileScene
 var healPotionUpgradeString = "[center]Heal health by [color=#0091FF]%s HP[/color][/center]"
 var powerupPotionUpgradeString = "[center]Increase attack power by [color=#0091FF]%s%%[/color][/center]"
 var powerupTileString = "[center]Increase tile damage by [color=#0091FF]%s HP[/color][/center]"
-var healTileString = "[center]Heals wizard by [color=#0091FF]%s HP[/color][/center]"
+var healTileString = "[center]Heals guardian by [color=#0091FF]%s HP[/color][/center]"
 var freezeTileString = "[center]Skips enemy's turn and increases tile damage by [color=#0091FF]%s HP[/color][/center]"
 var burnTileString = "[center]Deals extra damage of [color=#0091FF]%s%%[/color] of enemy's health[/center]"
 var paralyzeTileString = "[center]Decreases enemy's all stats by [color=#0091FF]%s%%[/color][/center]"

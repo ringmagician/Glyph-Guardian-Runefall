@@ -12,7 +12,7 @@ var buttonTypes = {
 	"shufflePotion" : "res://Resources/UI Elements/Buttons/shufflerotate.png",
 	"purifyPotion" : "res://Resources/UI Elements/Buttons/Potion/PurifyPotion.png",
 	
-	# Wizard Stats
+	# Guardian Stats
 	"health" : "res://Resources/UI Elements/Buttons/Cartoon RPG UI_Game Icon - Life.png",
 	"attack" : "res://Resources/UI Elements/Buttons/Cartoon RPG UI_Game Icon - Attack.png",
 	"defense" : "res://Resources/UI Elements/Buttons/Cartoon RPG UI_Game Icon - Defense.png",

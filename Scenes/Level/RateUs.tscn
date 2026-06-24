@@ -64,9 +64,9 @@ margin_top = -19.0
 margin_right = 115.709
 margin_bottom = 108.0
 custom_fonts/font = ExtResource( 6 )
-text = "Liked the Game?
+text = "Enjoying the archive?
 
-Rate us on the play store and get 1000 coins"
+A quick rating helps other word-game fans discover Glyph Guardian."
 align = 1
 valign = 1
 autowrap = true

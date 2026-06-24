@@ -32,7 +32,7 @@ func initialize(_health, _attack, _def, _playerCriticalHitPercent, _playerDodgeP
 	
 	# Loading dialogue box
 	statsDialogueRef = statsDialogue.instance()
-	statsDialogueRef.find_node("PlayerStats").initialize("Wizard Stats", health, _attack, def, criticalHitPercent, dodgePercent, self)
+	statsDialogueRef.find_node("PlayerStats").initialize("Guardian Stats", health, _attack, def, criticalHitPercent, dodgePercent, self)
 	add_child(statsDialogueRef)
 	
 # Called when the node enters the scene tree for the first time.

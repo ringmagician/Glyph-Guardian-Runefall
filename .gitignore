@@ -19,3 +19,5 @@ mono_crash.*.json
 keystore/
 .nativelib
 android/
+tools/
+builds/

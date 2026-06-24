@@ -1,10 +1,10 @@
 extends Control
 
 var dialog = [
-	'Congratulations, We have finally defeated all the enemies',
-	'Thank you for your help in eradicating all the evil forces from my magical world, now I can happily live in this world',
-	'Now try to triump over your peers by defeating as many enemies as possible in Endless mode and topping the leaderboard charts',
-	'I wish you Good Luck!!!'
+	'The last seal is restored. The Inkbound have been pushed beyond the margins.',
+	'Every recovered word now glows in the living archive because of you.',
+	'Endless mode remains open for guardians who want to chase deeper records and leaderboard glory.',
+	'Keep the archive bright.'
 ]
 
 var dialog_index = 0

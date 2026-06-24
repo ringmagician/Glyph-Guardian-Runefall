@@ -70,6 +70,7 @@ var enemyDodgePercent
 var enemyAnim
 var enemyCoins # Coins that each enemy gives
 var coinsEarned = 0
+var wordStreak = 0
 
 # Potions parameters
 var isPowerupPotionSet = false
@@ -322,7 +323,21 @@ func _set_enemy_params():
 	enemyDodgePercent = float(enemyStatsDict["enemyDodgePercent"])
 	enemyAnim = enemyStatsDict["animation"]
 	enemyCoins = int(enemyStatsDict["coins"])
-	
+
+func apply_word_streak(baseDamage):
+	if attackWordLength >= 5:
+		wordStreak += 1
+	else:
+		wordStreak = 0
+
+	var bonusPercent = min(wordStreak * 10, 50)
+	if bonusPercent <= 0:
+		return baseDamage
+
+	var bonusDamage = int((baseDamage * bonusPercent) / 100)
+	Global.show_floating_text(self, "Rune Streak +%s%%" % bonusPercent, "bleed", Vector2(0, -150))
+	return baseDamage + bonusDamage
+
 
 func _on_PauseButton_button_down():
 	play_button_click_sound()

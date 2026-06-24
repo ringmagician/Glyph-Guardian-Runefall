@@ -69,9 +69,9 @@ margin_top = -111.811
 margin_right = 141.286
 margin_bottom = 41.1893
 custom_fonts/font = ExtResource( 6 )
-text = "Liked the Game?
+text = "Liked the game?
 
-Share it with your friends and get 5000 coins. FB and Twitter give extra coins."
+Share Glyph Guardian with friends who enjoy word battles."
 align = 1
 valign = 1
 autowrap = true

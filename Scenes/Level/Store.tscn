@@ -305,7 +305,7 @@ margin_top = 15.8408
 margin_right = 94.366
 margin_bottom = 43.8408
 custom_fonts/font = ExtResource( 6 )
-text = "WIZARD"
+text = "GUARDIAN"
 __meta__ = {
 "_edit_use_anchors_": false
 }

@@ -1,6 +1,6 @@
 extends Node2D
 
-var LINK = "https://play.google.com/store/apps/details?id=com.bluemoongames.wordcharmer"
+var LINK = "https://play.google.com/store/apps/details?id=com.orbitforge.glyphguardian"
 var homeSceneRef
 
 func _ready():
@@ -11,7 +11,6 @@ func _on_RateButton_button_up():
 	homeSceneRef.play_button_click_sound()
 	OS.shell_open(LINK)
 	if not SavedGames.saveGameDict["rated"]:
-		SavedGames.saveGameDict["coins"] += 1000
 		SavedGames.saveGameDict["rated"] = true
 		SavedGames.save_game_state()
 	find_node("Control").visible = false
